@@ -1,0 +1,8 @@
+com\corentin\model\Contenu.class
+com\corentin\model\Thon.class
+com\corentin\model\Animal.class
+com\corentin\view\PanneauStats.class
+com\corentin\view\JeudelavieApp.class
+com\corentin\model\Mer.class
+com\corentin\model\Requin.class
+com\corentin\model\Position.class
